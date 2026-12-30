@@ -1,0 +1,59 @@
+{
+  "name": "folio",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "eslint",
+    "test": "tsx tests/numeros.test.ts && tsx tests/tablero.test.ts && tsx tests/buscar.test.ts && tsx tests/cupones.test.ts && tsx tests/presentaciones.test.ts && tsx tests/facturasMasivas.test.ts && tsx tests/aiu.test.ts && tsx tests/exogena.test.ts && tsx --conditions=react-server tests/seguridad.test.ts && tsx --conditions=react-server tests/db.test.ts && tsx tests/validacion.test.ts && tsx tests/letras.test.ts && tsx tests/cufe.test.ts && tsx --conditions=react-server tests/cifrado.test.mts && tsx --conditions=react-server tests/rut.test.mts && tsx tests/imagen.test.mts && tsx tests/xml.test.mts && tsx --conditions=react-server tests/matias.test.mts && tsx --conditions=react-server tests/wompi.test.mts",
+    "respaldo": "tsx scripts/respaldo/respaldo.ts",
+    "respaldo:restaurar": "tsx scripts/respaldo/restaurar.ts",
+    "test:respaldo": "tsx tests/respaldo.test.mts",
+    "test:postgres": "tsx --conditions=react-server tests/postgres/base.mts && tsx --conditions=react-server tests/postgres/simultaneas.mts",
+    "matias:token": "tsx scripts/matias/token.mts",
+    "matias:prueba": "tsx --conditions=react-server scripts/matias/prueba.mts",
+    "humo": "tsx tests/humo.mts"
+  },
+  "dependencies": {
+    "@supabase/ssr": "^0.12.7",
+    "@supabase/supabase-js": "^2.119.2",
+    "@types/qrcode": "^1.5.6",
+    "aws4fetch": "^1.0.20",
+    "exceljs": "^4.4.0",
+    "fast-xml-parser": "^5.12.1",
+    "jszip": "^3.10.2",
+    "next": "16.4.6",
+    "nodemailer": "^10.6.2",
+    "pdfjs-dist": "^4.10.38",
+    "postgres": "^4.2.0",
+    "qrcode": "^1.5.4",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "server-only": "^0.0.1",
+    "sharp": "^0.35.6",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@electric-sql/pglite": "^0.6.1",
+    "@tailwindcss/turbopack": "4.3.3",
+    "@types/node": "^20",
+    "@types/nodemailer": "^8.0.2",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "eslint": "^9",
+    "eslint-config-next": "16.4.6",
+    "pdf-lib": "^1.17.1",
+    "playwright-core": "^1.65.1",
+    "tailwindcss": "4.3.3",
+    "tsx": "^4.23.15",
+    "typescript": "^5"
+  },
+  "overrides": {
+    "uuid": "^11.1.1",
+    "unzipper": "^0.12.5",
+    "glob": "^15.0.3",
+    "minimatch": "^11.0.10"
+  }
+}
